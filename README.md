@@ -1,1 +1,1 @@
-QA screenshots for oliexe/paseo-bots#26. Not meant to be merged.
+QA screenshots for oliexe/paseo-bots#24 and #26. Not meant to be merged.
